@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for Fruit Menia (com.fruitmenia.game) by Anmol — offline Android puzzle game with zero data collection, zero ads, and local-only save storage." />
+  <meta name="theme-color" content="#257A42" />
+  <title>Fruit Menia — Privacy Policy</title>
+  <style>
+    :root {
+      --sky-top: #78D8FF;
+      --sky-mid: #CBEFFF;
+      --orchard-green: #69CD45;
+      --deep-green: #257A42;
+      --mint-soft: #EDF9EF;
+      --cream-card: #FFF9E8;
+      --cream-border: #E8DEC2;
+      --ink-dark: #22534D;
+      --ink-body: #244D48;
+      --ink-muted: #4B796D;
+      --orange: #FF982E;
+      --gold: #FFD447;
+      --coral: #FF5757;
+      --shadow-card: 0 18px 42px rgba(22, 74, 69, 0.16);
+      --shadow-pill: 0 5px 0 rgba(25, 96, 52, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink-body);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0) 26%),
+        radial-gradient(circle at 88% 14%, rgba(255, 212, 71, 0.28) 0%, rgba(255, 212, 71, 0) 24%),
+        linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 34%, #B5F0A5 74%, #69CD45 100%);
+      min-height: 100vh;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--deep-green);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 0 0 10px 0;
+      font-weight: 700;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      left: 12px;
+      top: 12px;
+    }
+
+    .page-shell {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 18px 44px;
+    }
+
+    .hero-card {
+      background: var(--cream-card);
+      border: 2px solid #FFFFFF;
+      border-bottom: 6px solid #E2D5B3;
+      border-radius: 28px;
+      padding: 30px 28px 26px;
+      box-shadow: var(--shadow-card);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brand-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .fruit-badge {
+      width: 62px;
+      height: 62px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 6px 10px rgba(34, 83, 77, 0.16));
+    }
+
+    .brand-wordmark {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-wordmark .fruit {
+      color: var(--orange);
+      text-shadow: 0 3px 0 #D96E11;
+    }
+
+    .brand-wordmark .menia {
+      color: var(--deep-green);
+      text-shadow: 0 3px 0 #17522C;
+    }
+
+    .hero-title {
+      margin: 8px 0 6px;
+      font-size: clamp(1.35rem, 3vw, 1.85rem);
+      color: var(--ink-dark);
+      font-weight: 800;
+    }
+
+    .hero-subtitle {
+      margin: 0 auto 18px;
+      max-width: 680px;
+      color: var(--ink-muted);
+      font-size: 1rem;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--mint-soft);
+      border: 1.5px solid #C9EBD0;
+      color: var(--ink-dark);
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+
+    .pill.accent {
+      background: #FFF2C9;
+      border-color: #F4D57A;
+      color: #6B4408;
+    }
+
+    .toc-nav {
+      margin-top: 20px;
+      background: rgba(255, 249, 232, 0.94);
+      border: 2px solid #FFFFFF;
+      border-bottom: 5px solid #E2D5B3;
+      border-radius: 22px;
+      padding: 16px 20px;
+      box-shadow: 0 10px 24px rgba(22, 74, 69, 0.1);
+    }
+
+    .toc-heading {
+      margin: 0 0 10px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      font-weight: 800;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .toc-links a {
+      display: inline-block;
+      text-decoration: none;
+      color: var(--deep-green);
+      background: #FFFFFF;
+      border: 1.5px solid #CFE8D5;
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+
+    .toc-links a:hover,
+    .toc-links a:focus {
+      background: var(--mint-soft);
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .policy-card {
+      margin-top: 20px;
+      background: var(--cream-card);
+      border: 2px solid #FFFFFF;
+      border-bottom: 6px solid #E2D5B3;
+      border-radius: 28px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .highlight-box {
+      background: var(--mint-soft);
+      border: 1.5px solid #CBEAD2;
+      border-radius: 18px;
+      padding: 14px 16px;
+    }
+
+    .highlight-box strong {
+      display: block;
+      color: var(--deep-green);
+      font-size: 0.96rem;
+      margin-bottom: 4px;
+    }
+
+    .highlight-box span {
+      font-size: 0.9rem;
+      color: var(--ink-body);
+    }
+
+    section {
+      padding: 18px 0;
+      border-top: 1.5px solid #EFE5CA;
+    }
+
+    section:first-of-type {
+      border-top: none;
+      padding-top: 4px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      color: var(--ink-dark);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--deep-green);
+      color: #FFFFFF;
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin: 0 0 10px;
+      font-size: 0.98rem;
+    }
+
+    ul {
+      margin: 6px 0 10px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      font-size: 0.97rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: #F4ECD4;
+      color: #35584E;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+
+    .contact-panel {
+      margin-top: 12px;
+      background: linear-gradient(135deg, #2C9E59 0%, #257A42 100%);
+      color: #FFFFFF;
+      border-radius: 22px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-pill);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .contact-panel h3 {
+      margin: 0 0 4px;
+      font-size: 1.15rem;
+    }
+
+    .contact-panel p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 0.95rem;
+    }
+
+    .email-btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #4F3106;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 11px 20px;
+      border-radius: 14px;
+      border-bottom: 4px solid #D9A71A;
+      transition: transform 0.12s ease;
+    }
+
+    .email-btn:hover,
+    .email-btn:focus {
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      color: #164A32;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    @media (max-width: 640px) {
+      .page-shell {
+        padding: 16px 12px 32px;
+      }
+      .hero-card,
+      .policy-card {
+        padding: 22px 18px;
+        border-radius: 22px;
+      }
+      .toc-nav {
+        padding: 14px;
+        border-radius: 18px;
+      }
+      .contact-panel {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to Privacy Policy</a>
+
+  <div class="page-shell">
+    <header class="hero-card">
+      <div class="brand-row">
+        <!-- Inline SVG Fruit Menia Orchard Emblem (zero external assets) -->
+        <svg class="fruit-badge" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fruit Menia Apple Emblem">
+          <defs>
+            <radialGradient id="appleGrad" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#FFE066" />
+              <stop offset="45%" stop-color="#FF6B57" />
+              <stop offset="100%" stop-color="#D62839" />
+            </radialGradient>
+            <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#9BE564" />
+              <stop offset="100%" stop-color="#257A42" />
+            </linearGradient>
+          </defs>
+          <path d="M60 27 C58 14 66 8 73 10" stroke="#6B4423" stroke-width="6" stroke-linecap="round" fill="none" />
+          <path d="M62 22 C74 8 93 12 91 27 C80 33 69 30 62 22 Z" fill="url(#leafGrad)" stroke="#1E5F34" stroke-width="2.5" />
+          <path d="M60 32 C42 26 20 40 20 67 C20 93 38 110 56 106 C59 105 61 105 64 106 C82 110 100 93 100 67 C100 40 78 26 60 32 Z" fill="url(#appleGrad)" stroke="#9B1B2B" stroke-width="3" />
+          <ellipse cx="39" cy="49" rx="7" ry="11" transform="rotate(-22 39 49)" fill="rgba(255,255,255,0.45)" />
+          <circle cx="46" cy="68" r="5.5" fill="#2A1A1F" />
+          <circle cx="74" cy="68" r="5.5" fill="#2A1A1F" />
+          <circle cx="44.2" cy="66" r="2" fill="#FFFFFF" />
+          <circle cx="72.2" cy="66" r="2" fill="#FFFFFF" />
+          <ellipse cx="38" cy="76" rx="5.5" ry="3.2" fill="#FF9EB5" />
+          <ellipse cx="82" cy="76" rx="5.5" ry="3.2" fill="#FF9EB5" />
+          <path d="M53 76 Q60 84 67 76" stroke="#2A1A1F" stroke-width="3.2" stroke-linecap="round" fill="none" />
+        </svg>
+        <h1 class="brand-wordmark">
+          <span class="fruit">Fruit</span> <span class="menia">Menia</span>
+        </h1>
+      </div>
+
+      <p class="hero-title">Privacy Policy</p>
+      <p class="hero-subtitle">
+        Transparency is core to Fruit Menia. This Privacy Policy explains clearly how Fruit Menia operates on Android and how your local game data is handled.
+      </p>
+
+      <div class="meta-pills">
+        <span class="pill accent">Effective &amp; Last Updated: December 17, 2026</span>
+        <span class="pill">Package: com.fruitmenia.game</span>
+        <span class="pill">Developer: Anmol</span>
+        <span class="pill">100% Offline Gameplay</span>
+      </div>
+    </header>
+
+    <nav class="toc-nav" aria-label="Privacy Policy Sections">
+      <p class="toc-heading">Quick Navigation</p>
+      <ul class="toc-links">
+        <li><a href="#overview">1. Overview</a></li>
+        <li><a href="#collection">2. Information Collection</a></li>
+        <li><a href="#local-storage">3. Local Progress Storage</a></li>
+        <li><a href="#permissions">4. Permissions</a></li>
+        <li><a href="#third-party">5. Third Parties &amp; Ads</a></li>
+        <li><a href="#sharing-security">6. Sharing &amp; Retention</a></li>
+        <li><a href="#children">7. Children's Privacy</a></li>
+        <li><a href="#choices">8. Your Choices</a></li>
+        <li><a href="#contact">9. Contact &amp; Updates</a></li>
+      </ul>
+    </nav>
+
+    <main id="main-content" class="policy-card">
+      <div class="highlight-grid">
+        <div class="highlight-box">
+          <strong>Zero Data Collected</strong>
+          <span>No accounts, names, emails, location, contacts, or analytics telemetry are collected.</span>
+        </div>
+        <div class="highlight-box">
+          <strong>Zero Ads &amp; Trackers</strong>
+          <span>Current version contains no Google AdMob ads, no UMP ad consent trackers, and no cookies.</span>
+        </div>
+        <div class="highlight-box">
+          <strong>On-Device Saves Only</strong>
+          <span>Scores, levels, stars, and sound toggles are stored privately on your own device.</span>
+        </div>
+      </div>
+
+      <section id="overview">
+        <h2><span class="sec-num">1</span> Application Overview &amp; Scope</h2>
+        <p>
+          This Privacy Policy applies to the mobile game <strong>Fruit Menia</strong> (Android package ID <code>com.fruitmenia.game</code>), developed and published by <strong>Anmol</strong> ("we", "our", or "Developer").
+        </p>
+        <p>
+          Fruit Menia is designed to function completely offline without requiring user registration, login, backend servers, or internet connectivity during gameplay.
+        </p>
+      </section>
+
+      <section id="collection">
+        <h2><span class="sec-num">2</span> Information Collection and Usage</h2>
+        <p><strong>Personal Information:</strong> Fruit Menia does <strong>not</strong> collect, ask for, transmit, or store any personal information (such as your name, email address, phone number, physical address, account credentials, photos, or payment details).</p>
+        <p><strong>Non-Personal &amp; Telemetry Information:</strong> Fruit Menia does <strong>not</strong> collect or transmit device identifiers, analytics events, crash diagnostics, IP addresses, usage telemetry, or behavioral profiles to any developer server or third-party service.</p>
+      </section>
+
+      <section id="local-storage">
+        <h2><span class="sec-num">3</span> Local Game Progress and Score Storage</h2>
+        <p>
+          To preserve your game session across restarts, Fruit Menia saves your gameplay state exclusively inside your Android device's private application storage directory (<code>Application.persistentDataPath</code>) using local JSON files (<code>fruit_merge_save.json</code> and a local backup <code>fruit_merge_save.json.bak</code>).
+        </p>
+        <ul>
+          <li>Endless Mode current score, best score, highest fruit reached, board fruit positions/velocities, and single-step undo state.</li>
+          <li>Level Mode unlocked levels, completed level IDs, best score per level, star ratings, remaining moves, objective progress, and active board snapshots.</li>
+          <li>Audio, music, and vibration toggle preferences.</li>
+        </ul>
+        <p>
+          All locally stored data remains solely on your device, is never uploaded to any external server, and is not accessible to other apps on standard unrooted Android devices.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2><span class="sec-num">4</span> Android App Permissions</h2>
+        <p>
+          Fruit Menia follows minimal privilege principles:
+        </p>
+        <ul>
+          <li>The application does <strong>not</strong> request <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code>, camera, microphone, location, contacts, or external file-storage permissions.</li>
+          <li>The compiled Android manifest includes standard platform hardware feature declarations and AndroidX internal signature-protected component initialization metadata (<code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>).</li>
+          <li>When you manually tap <strong>Privacy Policy</strong> or <strong>Contact Support</strong> inside the in-game settings menu, Android passes the external link or email intent (<code>mailto:anmoldec15@gmail.com</code>) to your chosen web browser or email client. Any interaction inside those external apps is governed by your browser or email provider's policies.</li>
+        </ul>
+      </section>
+
+      <section id="third-party">
+        <h2><span class="sec-num">5</span> Third-Party Services, Google AdMob &amp; Advertising Identifiers</h2>
+        <p>
+          As verified in Fruit Menia version <code>1.0.0</code>:
+        </p>
+        <ul>
+          <li><strong>Google AdMob / Advertising SDKs:</strong> Not integrated. No banner, interstitial, or rewarded advertisements are displayed.</li>
+          <li><strong>User Consent SDKs (Google UMP):</strong> Not currently required or integrated because no advertising or tracking SDKs are active.</li>
+          <li><strong>Advertising Identifiers:</strong> Fruit Menia does <strong>not</strong> access or collect the Android Advertising ID (GAID / <code>AD_ID</code>).</li>
+          <li><strong>Analytics, Crash Reporting, Firebase &amp; Cookies:</strong> None integrated. Fruit Menia uses zero HTTP cookies, zero Firebase SDKs, and zero remote crash reporting libraries.</li>
+        </ul>
+        <p>
+          If future updates introduce advertising (such as Google AdMob) or optional online services, we will update this Privacy Policy beforehand and present any legally required consent choices (including Google User Messaging Platform controls where applicable) before initializing those services.
+        </p>
+      </section>
+
+      <section id="sharing-security">
+        <h2><span class="sec-num">6</span> Data Sharing, Security, Retention &amp; Deletion</h2>
+        <p><strong>Data Sharing:</strong> Because Fruit Menia collects and transmits zero user data, no user data is ever sold, rented, disclosed, or shared with third parties.</p>
+        <p><strong>Data Security:</strong> Local save files are written atomically in your device's private app sandbox and protected with local integrity checksums solely to guard against unexpected power loss or file corruption.</p>
+        <p><strong>Retention &amp; Deletion:</strong> Local gameplay progress stays on your device until you delete it. You can permanently delete all local Fruit Menia save data at any time by:</p>
+        <ul>
+          <li>Opening Android <strong>Settings → Apps → Fruit Menia → Storage → Clear Storage / Clear Data</strong>, or</li>
+          <li>Uninstalling Fruit Menia from your device.</li>
+        </ul>
+        <p>If you contact support directly by email, your email address and message content will be used solely to respond to your inquiry and deleted upon request.</p>
+      </section>
+
+      <section id="children">
+        <h2><span class="sec-num">7</span> Children's Privacy</h2>
+        <p>
+          Fruit Menia is safe for players of all ages. Because the game operates completely offline, collects no personal data, includes no social/chat features, and contains no advertising or tracking SDKs, we do not knowingly or unknowingly collect personal information from children under 13 (or the equivalent minimum age in your jurisdiction). If a parent or guardian believes a child has sent personal information via direct support email, please contact us at <strong>anmoldec15@gmail.com</strong> so we can immediately delete the correspondence.
+        </p>
+      </section>
+
+      <section id="choices">
+        <h2><span class="sec-num">8</span> User Privacy Choices and Consent</h2>
+        <p>
+          You remain in full control of your in-game preferences:
+        </p>
+        <ul>
+          <li>Toggle Sound Effects, Music, and Vibration at any time from the in-game Pause / Settings menu.</li>
+          <li>Restart your active board anytime or clear local save storage via Android App Settings.</li>
+          <li>Because no ads or tracking SDKs are active in this version, no personalized ad opt-in or behavioral tracking consent is required.</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2><span class="sec-num">9</span> Contact Information &amp; Policy Changes</h2>
+        <p>
+          We may update this Privacy Policy periodically when new features or optional services are introduced. Any changes will be posted on this page with an updated effective date, and significant changes affecting data handling will be reflected prior to releasing app updates on Google Play.
+        </p>
+
+        <div class="contact-panel">
+          <div>
+            <h3>Questions or Support?</h3>
+            <p>Developer: <strong>Anmol</strong> &bull; Support Email: <strong>anmoldec15@gmail.com</strong></p>
+          </div>
+          <a class="email-btn" href="mailto:anmoldec15@gmail.com?subject=Fruit%20Menia%20Privacy%20%26%20Support">Email Support</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Anmol &bull; Fruit Menia (<code>com.fruitmenia.game</code>) &bull; Last Updated: December 17, 2026
+    </footer>
+  </div>
+</body>
+</html>
