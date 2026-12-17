@@ -414,7 +414,7 @@
         <span class="pill accent">Effective &amp; Last Updated: December 17, 2026</span>
         <span class="pill">Package: com.fruitmenia.game</span>
         <span class="pill">Developer: Anmol kumar</span>
-        <span class="pill">100% Offline Gameplay</span>
+        <span class="pill">Offline Gameplay + Optional Ads</span>
       </div>
     </header>
 
@@ -436,16 +436,16 @@
     <main id="main-content" class="policy-card">
       <div class="highlight-grid">
         <div class="highlight-box">
-          <strong>Zero Data Collected</strong>
-          <span>No accounts, names, emails, location, contacts, or analytics telemetry are collected.</span>
+          <strong>No Accounts Required</strong>
+          <span>We never collect names, emails, passwords, contacts, camera, or precise GPS location.</span>
         </div>
         <div class="highlight-box">
-          <strong>Zero Ads &amp; Trackers</strong>
-          <span>Current version contains no Google AdMob ads, no UMP ad consent trackers, and no cookies.</span>
+          <strong>Age-Gated LevelPlay Ads</strong>
+          <span>Optional ads run via Unity LevelPlay + Unity Ads with COPPA Kids Safe Mode for under-13 players.</span>
         </div>
         <div class="highlight-box">
           <strong>On-Device Saves Only</strong>
-          <span>Scores, levels, stars, and sound toggles are stored privately on your own device.</span>
+          <span>Scores, coins, boosters, levels, and settings are stored privately on your own device.</span>
         </div>
       </div>
 
@@ -455,14 +455,15 @@
           This Privacy Policy applies to the mobile game <strong>Fruit Menia</strong> (Android package ID <code>com.fruitmenia.game</code>), developed and published by <strong>Anmol kumar</strong> ("we", "our", or "Developer").
         </p>
         <p>
-          Fruit Menia is designed to function completely offline without requiring user registration, login, backend servers, or internet connectivity during gameplay.
+          Fruit Menia plays completely offline with no account or login required. When internet connectivity is available and advertising is enabled, Fruit Menia uses <strong>Unity LevelPlay Mediation</strong> with <strong>Unity Ads</strong> to display optional rewarded ads, menu banners, and post-game interstitial ads subject to your age selection and privacy choices.
         </p>
       </section>
 
       <section id="collection">
         <h2><span class="sec-num">2</span> Information Collection and Usage</h2>
-        <p><strong>Personal Information:</strong> Fruit Menia does <strong>not</strong> collect, ask for, transmit, or store any personal information (such as your name, email address, phone number, physical address, account credentials, photos, or payment details).</p>
-        <p><strong>Non-Personal &amp; Telemetry Information:</strong> Fruit Menia does <strong>not</strong> collect or transmit device identifiers, analytics events, crash diagnostics, IP addresses, usage telemetry, or behavioral profiles to any developer server or third-party service.</p>
+        <p><strong>Personal Information Collected Directly by Developer:</strong> Fruit Menia does <strong>not</strong> ask for or collect your name, email address, phone number, physical address, account login, photos, or payment details.</p>
+        <p><strong>Third-Party Advertising SDK Data (When Online &amp; Eligible):</strong> For players aged 13 or older who grant consent, Unity LevelPlay and Unity Ads may process limited technical and advertising signals strictly to deliver ads, measure ad performance, cap frequency, and prevent ad fraud, including IP address (for coarse country/region and fraud protection), Android Advertising ID (GAID, only when permitted), device model/OS version, and ad interaction events (impressions/clicks/reward completions).</p>
+        <p><strong>Players Under 13 / Kids Safe Mode:</strong> When a player selects Under 13 (or before age selection is completed), Fruit Menia enables strict COPPA child-directed flags (<code>SetCOPPA(true)</code>, disabling personalized ad consent) so behavioral tracking and personalized ad profiling are disabled.</p>
       </section>
 
       <section id="local-storage">
@@ -473,69 +474,56 @@
         <ul>
           <li>Endless Mode current score, best score, highest fruit reached, board fruit positions/velocities, and single-step undo state.</li>
           <li>Level Mode unlocked levels, completed level IDs, best score per level, star ratings, remaining moves, objective progress, and active board snapshots.</li>
-          <li>Audio, music, and vibration toggle preferences.</li>
+          <li>Virtual Coin balance, Fruit Pop booster count, audio/music/vibration settings, and your local Age Gate / Privacy Choices flags.</li>
         </ul>
         <p>
-          All locally stored data remains solely on your device, is never uploaded to any external server, and is not accessible to other apps on standard unrooted Android devices.
+          All gameplay saves remain solely on your device, are never uploaded to a developer server, and are isolated within Android's app sandbox.
         </p>
       </section>
 
       <section id="permissions">
         <h2><span class="sec-num">4</span> Android App Permissions</h2>
-        <p>
-          Fruit Menia follows minimal privilege principles:
-        </p>
         <ul>
-          <li>The application does <strong>not</strong> request <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code>, camera, microphone, location, contacts, or external file-storage permissions.</li>
-          <li>The compiled Android manifest includes standard platform hardware feature declarations and AndroidX internal signature-protected component initialization metadata (<code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>).</li>
-          <li>When you manually tap <strong>Privacy Policy</strong> or <strong>Contact Support</strong> inside the in-game settings menu, Android passes the external link or email intent (<code>mailto:anmoldec15@gmail.com</code>) to your chosen web browser or email client. Any interaction inside those external apps is governed by your browser or email provider's policies.</li>
+          <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used solely by the Unity LevelPlay Mediation &amp; Unity Ads SDKs to check connectivity and load/display advertisements when online. Gameplay works offline without blocking the user.</li>
+          <li><code>com.google.android.gms.permission.AD_ID</code>: Standard Android Advertising ID permission included for ad mediation attribution and fraud prevention for eligible consented players aged 13+, and restricted for under-13 / COPPA users via SDK child-directed flags.</li>
+          <li>Fruit Menia does <strong>not</strong> request camera, microphone, fine/GPS location, contacts, SMS, or external file-storage permissions.</li>
+          <li>When you tap <strong>Privacy Policy</strong> or <strong>Contact Support</strong> inside the Settings menu, Android hands the external URL or <code>mailto:anmoldec15@gmail.com</code> intent to your system browser or email app.</li>
         </ul>
       </section>
 
       <section id="third-party">
-        <h2><span class="sec-num">5</span> Third-Party Services, Google AdMob &amp; Advertising Identifiers</h2>
-        <p>
-          As verified in Fruit Menia version <code>1.0.0</code>:
-        </p>
+        <h2><span class="sec-num">5</span> Third-Party Services, Mediation &amp; Advertising Identifiers</h2>
         <ul>
-          <li><strong>Google AdMob / Advertising SDKs:</strong> Not integrated. No banner, interstitial, or rewarded advertisements are displayed.</li>
-          <li><strong>User Consent SDKs (Google UMP):</strong> Not currently required or integrated because no advertising or tracking SDKs are active.</li>
-          <li><strong>Advertising Identifiers:</strong> Fruit Menia does <strong>not</strong> access or collect the Android Advertising ID (GAID / <code>AD_ID</code>).</li>
-          <li><strong>Analytics, Crash Reporting, Firebase &amp; Cookies:</strong> None integrated. Fruit Menia uses zero HTTP cookies, zero Firebase SDKs, and zero remote crash reporting libraries.</li>
+          <li><strong>Unity LevelPlay Mediation &amp; Unity Ads Bidding:</strong> Integrated for optional Rewarded Ads (extra moves / continue, 2x coins, Fruit Pop booster), non-gameplay Menu Banners, and frequency-capped post-game Interstitials. Links to partner policies:
+            <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a> &amp;
+            <a href="https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/" target="_blank" rel="noopener noreferrer">Unity LevelPlay / ironSource Privacy Policy</a>.</li>
+          <li><strong>Google AdMob &amp; UMP:</strong> <strong>Not integrated.</strong></li>
+          <li><strong>Firebase, Third-Party Analytics, Crashlytics &amp; Social Logins:</strong> <strong>Not integrated.</strong></li>
         </ul>
-        <p>
-          If future updates introduce advertising (such as Google AdMob) or optional online services, we will update this Privacy Policy beforehand and present any legally required consent choices (including Google User Messaging Platform controls where applicable) before initializing those services.
-        </p>
       </section>
 
       <section id="sharing-security">
         <h2><span class="sec-num">6</span> Data Sharing, Security, Retention &amp; Deletion</h2>
-        <p><strong>Data Sharing:</strong> Because Fruit Menia collects and transmits zero user data, no user data is ever sold, rented, disclosed, or shared with third parties.</p>
-        <p><strong>Data Security:</strong> Local save files are written atomically in your device's private app sandbox and protected with local integrity checksums solely to guard against unexpected power loss or file corruption.</p>
-        <p><strong>Retention &amp; Deletion:</strong> Local gameplay progress stays on your device until you delete it. You can permanently delete all local Fruit Menia save data at any time by:</p>
-        <ul>
-          <li>Opening Android <strong>Settings → Apps → Fruit Menia → Storage → Clear Storage / Clear Data</strong>, or</li>
-          <li>Uninstalling Fruit Menia from your device.</li>
-        </ul>
-        <p>If you contact support directly by email, your email address and message content will be used solely to respond to your inquiry and deleted upon request.</p>
+        <p><strong>Data Sharing:</strong> Developer Anmol kumar never sells personal data and operates no user-data backend. When ads load online, ad delivery/measurement signals described in Section 2 are transmitted securely over HTTPS to Unity LevelPlay / Unity Ads solely for ad serving, fraud prevention, and regulatory compliance.</p>
+        <p><strong>Data Security:</strong> Ad SDK network requests use TLS/HTTPS encryption in transit. Local game saves use atomic replacement and checksums on-device.</p>
+        <p><strong>Retention &amp; Deletion:</strong> Delete all local save data and age/consent choices anytime via Android <strong>Settings → Apps → Fruit Menia → Storage → Clear Data</strong> or by uninstalling. You may also reset your Android Advertising ID in Android <strong>Settings → Privacy → Ads</strong> or contact <strong>anmoldec15@gmail.com</strong> regarding support emails.</p>
       </section>
 
       <section id="children">
-        <h2><span class="sec-num">7</span> Children's Privacy</h2>
+        <h2><span class="sec-num">7</span> Children's Privacy &amp; Google Play Families</h2>
         <p>
-          Fruit Menia is safe for players of all ages. Because the game operates completely offline, collects no personal data, includes no social/chat features, and contains no advertising or tracking SDKs, we do not knowingly or unknowingly collect personal information from children under 13 (or the equivalent minimum age in your jurisdiction). If a parent or guardian believes a child has sent personal information via direct support email, please contact us at <strong>anmoldec15@gmail.com</strong> so we can immediately delete the correspondence.
+          Fruit Menia uses a neutral Age Gate on launch to identify whether a player is under 13 (or equivalent age of consent) and sets strict COPPA child-directed protection (<code>SetCOPPA(true)</code>) for under-13 players and prior to age confirmation. Behavioral ad tracking and personalized ad profiling are disabled for children. Parents or guardians with questions may contact <strong>anmoldec15@gmail.com</strong>.
         </p>
       </section>
 
       <section id="choices">
         <h2><span class="sec-num">8</span> User Privacy Choices and Consent</h2>
         <p>
-          You remain in full control of your in-game preferences:
+          You can update your age group and advertising privacy preferences anytime:
         </p>
         <ul>
-          <li>Toggle Sound Effects, Music, and Vibration at any time from the in-game Pause / Settings menu.</li>
-          <li>Restart your active board anytime or clear local save storage via Android App Settings.</li>
-          <li>Because no ads or tracking SDKs are active in this version, no personalized ad opt-in or behavioral tracking consent is required.</li>
+          <li>Open <strong>Settings &amp; Pause → Privacy Choices</strong> (or <strong>About Game → Privacy Choices</strong>) inside Fruit Menia to toggle personalized ads consent (`13+`) or Kids Safe Mode.</li>
+          <li>Adjust Sound Effects, Music, and Vibration independently in Settings, or play completely offline with zero ads.</li>
         </ul>
       </section>
 
